@@ -1,0 +1,63 @@
+.header{
+    position: relative;
+    height: 200px;
+    margin-bottom: 50px;
+}
+
+.title{
+    font-family: Helvetica;
+    font-size: 100px;
+    font-weight: bold;
+    color:khaki;
+    text-align: center;
+    line-height: 200px;
+}
+
+.pattern{
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+#firstsection {
+    font-family: Helvetica;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    background-color: mediumspringgreen;
+    margin-bottom: 30px;
+}
+
+#secondsection {
+    font-family: Helvetica;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    background-color: lightcoral;
+    margin-bottom: 30px;
+}
+
+#thirdsection {
+    font-family: Helvetica;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    background-color: skyblue;
+    margin-bottom: 30px;
+}
+
+
+
+.p-titles{
+    font-weight: bold;
+    font-size: large;
+}
+
+.blue-font{
+    font-family: Helvetica;
+    font-weight: bold;
+    color: blue;
+}
